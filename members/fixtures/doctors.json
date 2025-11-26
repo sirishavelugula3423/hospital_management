@@ -1,0 +1,42 @@
+[
+  {
+    "model": "members.doctor",
+    "pk": 1,
+    "fields": {
+      "name": "Dr. John",
+      "specialization": "Cardiologist"
+    }
+  },
+  {
+    "model": "members.doctor",
+    "pk": 2,
+    "fields": {
+      "name": "Dr. Maya",
+      "specialization": "Dermatologist"
+    }
+  },
+  {
+    "model": "members.doctor",
+    "pk": 3,
+    "fields": {
+      "name": "Dr. Rohan",
+      "specialization": "Neurologist"
+    }
+  },
+  {
+    "model": "members.doctor",
+    "pk": 4,
+    "fields": {
+      "name": "Dr. Sana",
+      "specialization": "Gynecologist"
+    }
+  },
+  {
+    "model": "members.doctor",
+    "pk": 5,
+    "fields": {
+      "name": "Dr. Akash",
+      "specialization": "General Physician"
+    }
+  }
+]

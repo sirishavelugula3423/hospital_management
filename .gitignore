@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pyd
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff
+*.log
+staticfiles/
+static/
+media/
+*.sqlite3
+db.sqlite3
+
+# Django migrations (optional — keep only if you want to ignore initial migrations)
+#**/migrations/
+# !**/migrations/__init__.py
+
+# Environment variables
+.env
+*.env
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / distribution
+build/
+dist/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# Pytest / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Backup files
+*.bak
+*.swp
+
+# Node modules (if using React/DRF or frontend inside project)
+node_modules/
+
+# Media/uploads (optional, if they are user-uploaded files)
+uploads/
+media/
+
+# Cache
+.cache/
