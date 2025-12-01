@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Patient, Doctor, Appointment, BookingAppointment, ConsultationList
+from .models import Patient, Appointment, BookingAppointment, ConsultationList
 
 
 class PatientSerializer(serializers.ModelSerializer):
@@ -8,19 +8,25 @@ class PatientSerializer(serializers.ModelSerializer):
         fields = "__all__"
 
 
-class DoctorSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = Doctor
-        fields = "__all__"
-
-
 class AppointmentSerializer(serializers.ModelSerializer):
-    doctor_name = serializers.CharField(source="doctor.name", read_only=True)
     patient_name = serializers.CharField(source="patient.name", read_only=True)
+    doctor_name = serializers.CharField(source="doctor.name", read_only=True)
+    problem = serializers.CharField(source="patient.description", read_only=True)
 
     class Meta:
         model = Appointment
-        fields = "__all__"
+        fields = [
+            "id",
+            "patient",
+            "patient_name",
+            "doctor",
+            "doctor_name",
+            "problem",   # <-- now mapped correctly
+            "date",
+            "time",
+            "status",
+        ]
+
 
 
 class BookingAppointmentSerializer(serializers.ModelSerializer):

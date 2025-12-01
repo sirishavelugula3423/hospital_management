@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'members',
     'corsheaders',
-    'rest_framework'
+    'rest_framework',
+    'doctorprofile',
 ]
 
 MIDDLEWARE = [
@@ -84,8 +85,14 @@ WSGI_APPLICATION = 'hospital.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        # 'ENGINE': 'django.db.backends.sqlite3',
+        # 'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'hospital_db',       # your database name
+        'USER': 'postgres',          # your pgAdmin username
+        'PASSWORD': '1005', # your pgAdmin password
+        'HOST': 'localhost',
+        'PORT': '5432',
     }
 }
 
@@ -140,3 +147,6 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+import logging
+logging.basicConfig(level=logging.DEBUG)
